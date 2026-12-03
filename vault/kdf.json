@@ -1,6 +1,7 @@
 {
   "alg": "PBKDF2-SHA256",
   "iterations": 310000,
-  "salt": "Cnwq6le0PyRw20mvGIBlrw==",
-  "version": 1
+  "salt": "v3xVjOUyN8eYSkiRL7aMgg==",
+  "version": 1,
+  "manifest": "vault/m_eadd2867238e911d111e12bdd77579ef.enc"
 }
